@@ -84,4 +84,16 @@ public class Grupo implements ElementoCasa {
             elemento.inscreverEmTodos(o);
         }
     }
+
+    @Override
+    public List<Dispositivo> listarDispositivos() {
+
+        List<Dispositivo> lista = new ArrayList<Dispositivo>();
+
+        for (ElementoCasa elemento : elementos) {
+            lista.addAll(elemento.listarDispositivos());
+        }
+
+        return lista;
+    }
 }

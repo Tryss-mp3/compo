@@ -1,3 +1,5 @@
+import java.util.List;
+
 public interface ElementoCasa {
 
     String nome();
@@ -11,5 +13,7 @@ public interface ElementoCasa {
     void exibir(int nivel);
 
     void inscreverEmTodos(ObservadorCasa o);
+
+    List<Dispositivo> listarDispositivos();
 
 }

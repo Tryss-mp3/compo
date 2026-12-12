@@ -88,4 +88,12 @@ public abstract class Dispositivo implements ElementoCasa {
                 recuo + nome + " [" + estado + "]"
         );
     }
+
+    @Override
+    public List<Dispositivo> listarDispositivos() {
+        List<Dispositivo> lista = new ArrayList<Dispositivo>();
+        lista.add(this);
+
+        return lista;
+    }
 }

@@ -7,7 +7,7 @@ public class PainelConsumo implements ObservadorCasa {
     }
 
     @Override
-    public void dispositivoMudou(Dispositivo d) {
+    public void dispositivoMudou(Dispositivo dispositivo) {
         System.out.println(
                 "Painel: consumo total = " + casa.consumoWatts() + " W"
         );
