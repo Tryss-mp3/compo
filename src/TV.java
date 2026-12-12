@@ -1,4 +1,6 @@
-package PACKAGE_NAME;
+public class TV extends Dispositivo {
 
-public class TV {
+    public TV(String nome) {
+        super(nome, 100);
+    }
 }

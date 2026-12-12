@@ -1,4 +1,7 @@
-package PACKAGE_NAME;
+public class Lampada extends Dispositivo {
 
-public class Lampada {
+    public Lampada(String nome) {
+        super(nome, 10);
+    }
+
 }

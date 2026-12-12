@@ -1,4 +1,15 @@
-package PACKAGE_NAME;
+public interface ElementoCasa {
 
-public class ElementoCasa {
+    String nome();
+
+    void ligar();
+
+    void desligar();
+
+    double consumoWatts();
+
+    void exibir(int nivel);
+
+    void inscreverEmTodos(ObservadorCasa o);
+
 }

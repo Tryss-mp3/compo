@@ -1,4 +1,7 @@
-package PACKAGE_NAME;
+public class ArCondicionado extends Dispositivo{
 
-public class ArCondicionado {
+    public ArCondicionado(String nome) {
+        super(nome, 1200);
+    }
+
 }
